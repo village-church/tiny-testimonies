@@ -59,7 +59,7 @@ const stories = (await getCollection("story")).sort(
           Coming Soon!
         </div>
       ) : (
-        <div class="flex flex-row justify-start flex-wrap gap-4">
+        <div class="flex flex-col md:flex-row md:flex-wrap gap-4">
           {stories.reverse().map((story) => (
             <Tile
               title={story.data.title}
